@@ -176,6 +176,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [modal-layout-component](https://github.com/ArtemZhyto/Modal-layout-component) - Lightweight and accessible headless modal layout for Next.js with focus trapping.
 - [next-api-decorators](https://github.com/storyofams/next-api-decorators) - Decorators to create typed Next.js API routes, with easy request validation and transformation.
 - [Vercel AI SDK](https://github.com/vercel/ai) - The AI Toolkit for TypeScript. Build AI-powered applications with React, Next.js, Vue, Svelte, and Node.js.
+- [vibe-security-guard](https://github.com/Tomsabay/vibe-security-guard) - Zero-dependency pre-launch security scanner for Next.js & Supabase apps (catches `NEXT_PUBLIC_*` secret leaks, unauthenticated `'use server'` mutations, client-side `service_role` usage, and SQL migrations missing RLS).
 - [CopilotKit](https://github.com/CopilotKit/CopilotKit) - React UI + elegant infrastructure for AI Copilots, AI chatbots, and in-app AI agents in your Next.js apps.
 - [ogimg.xyz](https://ogimg.xyz) - OG image generation API with 10 templates, background patterns, and URL auto-fetch. Built with Next.js + Satori on Vercel Edge.
 - [ShotOG](https://github.com/nicepkg/shotog) - Dynamic OG image generation API for Next.js apps, powered by Cloudflare Workers.
