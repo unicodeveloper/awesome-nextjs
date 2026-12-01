@@ -140,6 +140,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [A11y Starter Kit](https://github.com/thefrontkit/a11y-starter-kit-code) - Accessibility-first Next.js starter kit with best practices for building inclusive web apps. Demo: https://a11y-starter-kit.vercel.app/
 - [GenPM Kits](https://genpm.net) - Next.js kits (store, blog, CMS, landing, dropshipping) installed as source code you own, with Stripe, Drizzle and auth wired in and rules for your AI agent.
 - [Midnight Lite](https://github.com/vilqor/midnight-lite) - Free dark landing page template for AI and SaaS products with Next.js 16, Tailwind CSS v4 and shadcn/ui. MIT licensed. [Demo](https://midnight-lite.vilqor.com)
+- [GliaKit](https://github.com/baxterdv/gliakit-boilerplate) - Free Next.js 16 SaaS boilerplate with 13 designed screens, shadcn/ui components, Clerk, Stripe, Prisma and Resend ready to switch on, a matching Figma design system and AI rules for Cursor and Claude Code. [Demo](https://demo.gliakit.com)
 
 ## Extensions
 
