@@ -206,6 +206,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [Plate](https://github.com/knipferrc/plate) - The task management app to rule them all.
 - [Dashboard](https://github.com/danielbayerlein/dashboard) - Create your own team dashboard with custom widgets.
 - [Snape](https://github.com/ritz078/snape) - A torrent client to search, stream and download torrents.
+- [TypeMatchup](https://www.typematchup.org/) - A Pokémon type calculator with single- and dual-type matchup pages built with the Next.js App Router.
 - [Trello Resume](https://github.com/juliandavidmr/TrelloResume) - Converts trello data into fast read information.
 - [Server Authentication with JWT](https://github.com/estrada9166/server-authentication-next.js) - Server authentication, prevent render before validation.
 - [Alexander Kachkaev’s website](https://gitlab.com/kachkaev/website-frontend/) – personal homepage built with Next.js, GraphQL, Docker and Kubernetes. Uses apollo client, react-intl, styled-components and recompose. Docker images are automatically built by GitLab CI.
