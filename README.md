@@ -230,7 +230,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [StorageBox](https://github.com/AlandSleman/StorageBox) - A Simple File Storage Service Built with Go and Next.js.
 - [Taskade](https://taskade.com/) - AI-powered workspace for teams with real-time collaboration, AI agents, project management, and workflow automation.
 - [Vizz.fm](https://vizz.fm) - Browser-based music visualizer built with Next.js, Three.js, and the Web Audio API.
-- [Tivrin](https://tivrin.com) - Global job search, visa-sponsorship filters, and employer-stated pay benchmarks across 21+ markets built with Next.js App Router.
+- [Tivrin](https://tivrin.com) - Global job search, visa-sponsorship filters, and employer-stated pay benchmarks across 28 global markets built with Next.js App Router.
 
 ## Books
 
