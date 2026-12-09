@@ -184,6 +184,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 
 ## Apps
 
+- [AI Relay](https://github.com/MoyuFamily/ai-relay) - Lightweight personal multi-relay AI API gateway unifying OpenAI, Claude, and Gemini Native endpoints with Tier failover, 429 cooldown, balance probing, and an Admin Console built with Next.js App Router and OpenNext (deployable to Cloudflare Workers, Vercel, or Docker).
 - [API Status Check](https://apistatuscheck.com) - Real-time status monitoring dashboard tracking 2,500+ APIs and cloud services. Built with Next.js and deployed on Vercel.
 - [Calculora](https://calculora.net) - 300+ free online calculators across finance, health, science, math, and developer tools. 25 languages, dark mode, SEO-enriched, built with Next.js App Router and Tailwind CSS.
 - [Ceramic Coating Near Me](https://ceramiccoatingshopsnearme.com/) - Independent directory and publication built with Next.js for finding ceramic-coating shops in the United States and understanding coating options.
