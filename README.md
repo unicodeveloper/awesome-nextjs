@@ -158,6 +158,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [next-routes-middleware](https://github.com/revskill10/next-routes-middleware) - A NextJS routing middleware
 - [Serverless Framework plugin for Next.js](https://github.com/danielcondemarin/serverless-nextjs-plugin) - Deploy serverless applications with ease.
 - [Terraform For Next.js](https://github.com/ematipico/terraform-nextjs-plugin) - Deploy your application using Terraform
+- [Geo Consent](https://github.com/AnvionixLabs/geo-consent) - Region-aware cookie consent banner and Google Consent Mode v2 for Next.js apps, with Global Privacy Control and Cloudflare geo helpers.
 - [next-session](https://github.com/hoangvvo/next-session) - Session middleware for Next.js
 - [next-iron-session](https://github.com/vvo/next-iron-session) - Next.js stateless session utility using signed and encrypted cookies to store data
 - [Next PurgeCSS](https://github.com/lucleray/next-purgecss) - Easily integrate [Purgecss](https://www.purgecss.com/), which helps you remove unused CSS from your bundle.
