@@ -195,6 +195,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [Looot Network](https://github.com/loootai/looot-network) - Open source alternative to Happenstance: search your own LinkedIn, Google Contacts or CSV network in plain language. Built with Next.js 16 and Supabase, MIT, with a demo mode; optional paid enrichment needs a looot API key.
 - [NextJS GOT](https://github.com/auth0-blog/nextjs-got) - Simple Next.js application that showcases Game of Thrones Characters.
 - [Relate](https://github.com/RelateNow/relate) - Mindfulness community - React, GraphQL, Next.js.
+- [Sloane](https://www.sloane.world) - AI companion web app with 80+ curated personas, face-anchored identity (LoRA) keeping photos consistent across sessions, persistent memory, and voice notes. Built with Next.js 16 App Router on Vercel, also ships a Streamable HTTP MCP endpoint at `/mcp` for agent discovery.
 - [Password](https://github.com/dotcypress/password) - One password, right way.
 - [Next Todos](https://github.com/lipp/next-todos) - Todo list written in Next.js.
 - [Hacker News](https://github.com/lipp/hackernews) - Another Hacker News written in Next.js.
