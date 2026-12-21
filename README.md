@@ -141,6 +141,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [GenPM Kits](https://genpm.net) - Next.js kits (store, blog, CMS, landing, dropshipping) installed as source code you own, with Stripe, Drizzle and auth wired in and rules for your AI agent.
 - [Midnight Lite](https://github.com/vilqor/midnight-lite) - Free dark landing page template for AI and SaaS products with Next.js 16, Tailwind CSS v4 and shadcn/ui. MIT licensed. [Demo](https://midnight-lite.vilqor.com)
 
+- [ShipNext Kit Lite](https://github.com/doyzfin/shipnext-kit-lite) - Free Next.js 16 and Tailwind CSS v4 SaaS landing page and sign-in starter with three WCAG AA palettes and a DESIGN.md for AI coding tools. MIT licensed. [Demo](https://doyzfin.github.io/shipnext-kit-demo/)
 ## Extensions
 
 - [Next universal language detector](https://github.com/UnlyEd/universal-language-detector) - Language detector that works universally (browser + server) - Meant to be used with a universal framework, such as Next.js [DEMO](https://universal-language-detector.now.sh/)
