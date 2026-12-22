@@ -150,6 +150,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [Next With Apollo](https://github.com/lfades/next-with-apollo) - Apollo Graphql integration for Next.js
 - [Next SEO](https://github.com/garmeeh/next-seo) - SEO made easy for Next.js
 - [Next-Sitemap](https://github.com/iamvishnusankar/next-sitemap) - Sitemap generator for Next.js
+- [Next Auto Sitemap](https://github.com/mawaisismail/next-auto-sitemap) - Sitemap and robots.txt for Next.js 15 and 16, generated from the build output; a drop-in replacement for next-sitemap.
 - [Next UserAgent](https://github.com/tokuda109/next-useragent) - UserAgent parser for Next.js
 - [Next Cookie](https://github.com/tokuda109/next-cookie) - Cookie serializer and deserializer library for Next.js.
 - [Nextein](https://github.com/elmasse/nextein) - A static site generator based in Next.js.
