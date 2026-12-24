@@ -81,6 +81,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [Top Next.js Admin & Dashboard Templates](https://blog.codedthemes.com/nextjs-admin-dashboard-templates/)
 - [Next.js Cheatsheet](https://blog.codedthemes.com/nextjs-cheatsheet/)
 - [A Guide to Performance Optimization with Next.js](https://www.debugbear.com/blog/nextjs-performance)
+- [Best hosting for Next.js: managed platforms vs a VPS](https://html5advent.com/guides/best-hosting-for-nextjs) - Static export vs SSR/ISR runtime needs, and a side-by-side comparison of managed platforms and self-hosting on a VPS.
 
 ## Boilerplates
 
