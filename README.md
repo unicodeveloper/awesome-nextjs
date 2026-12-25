@@ -36,6 +36,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 
 - [Blog](https://nextjs.org/blog)
 - [Learn](https://nextjs.org/learn)
+- [Next.js Support Dates](https://versiondude.net/support/nextjs) - Supported release lines, latest patch and end-of-life date of each Next.js version.
 - [Vercel TV](https://vercel.com/tv)
 - [Bulletproof Next](https://getstarted.sh/bulletproof-next)
 
