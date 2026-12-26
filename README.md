@@ -181,6 +181,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [ShotOG](https://github.com/nicepkg/shotog) - Dynamic OG image generation API for Next.js apps, powered by Cloudflare Workers.
 - [Frontman](https://github.com/frontman-ai/frontman) - An open-source AI coding agent that lives in your browser, enabling visual element selection and plain-English code edits with hot reload.
 - [@farming-labs/docs](https://github.com/farming-labs/docs) - A modern documentation framework that works. One config file, zero boilerplate.
+- [prototype-launch-check](https://github.com/founden-bot/prototype-launch-check) - Zero-dependency Node.js CLI and GitHub Action that audits Next.js and AI-generated exports (Lovable, Bolt.new, v0, Replit, Cursor) for leaked NEXT_PUBLIC_ secrets, hardcoded preview URLs, missing .env/lockfile hygiene, and staging noindex tags before production deploy.
 
 ## Apps
 
