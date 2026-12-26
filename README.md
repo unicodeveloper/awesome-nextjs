@@ -181,6 +181,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [ShotOG](https://github.com/nicepkg/shotog) - Dynamic OG image generation API for Next.js apps, powered by Cloudflare Workers.
 - [Frontman](https://github.com/frontman-ai/frontman) - An open-source AI coding agent that lives in your browser, enabling visual element selection and plain-English code edits with hot reload.
 - [@farming-labs/docs](https://github.com/farming-labs/docs) - A modern documentation framework that works. One config file, zero boilerplate.
+- [internetdata-next](https://github.com/internetdata/sdk-nodejs-nextjs) - Middleware that looks up each visitor's IP address, so your pages and API routes know their country and network. It can refuse visitors by country, ASN or Tor with a free InternetData API key, and by VPN or proxy on a paid plan.
 
 ## Apps
 
