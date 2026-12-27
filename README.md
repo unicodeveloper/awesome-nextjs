@@ -181,6 +181,7 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [ShotOG](https://github.com/nicepkg/shotog) - Dynamic OG image generation API for Next.js apps, powered by Cloudflare Workers.
 - [Frontman](https://github.com/frontman-ai/frontman) - An open-source AI coding agent that lives in your browser, enabling visual element selection and plain-English code edits with hot reload.
 - [@farming-labs/docs](https://github.com/farming-labs/docs) - A modern documentation framework that works. One config file, zero boilerplate.
+- [Next.js Env and Client Bundle Secret Leak Preflight](https://github.com/arnabm14/production-guardrails-cli/tree/main/tools/nextjs-env-secret-leak-preflight) - Offline zero-dependency Node.js CLI scanner for Next.js repos catching NEXT_PUBLIC_ secret leaks, unignored .env files, next.config client bundle inlining, and hardcoded provider keys.
 
 ## Apps
 
