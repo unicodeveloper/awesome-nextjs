@@ -141,6 +141,8 @@ _List inspired by the [awesome](https://github.com/sindresorhus/awesome) list th
 - [GenPM Kits](https://genpm.net) - Next.js kits (store, blog, CMS, landing, dropshipping) installed as source code you own, with Stripe, Drizzle and auth wired in and rules for your AI agent.
 - [Midnight Lite](https://github.com/vilqor/midnight-lite) - Free dark landing page template for AI and SaaS products with Next.js 16, Tailwind CSS v4 and shadcn/ui. MIT licensed. [Demo](https://midnight-lite.vilqor.com)
 
+- [Contractor & Home-Project Starter](https://github.com/instabids/contractor-starter-nextjs) - MIT Next.js and Tailwind CSS starter pre-wired with keyless material calculators and 47 offline bilingual Open Home Quote Standard (OHQS) scope forms.
+
 ## Extensions
 
 - [Next universal language detector](https://github.com/UnlyEd/universal-language-detector) - Language detector that works universally (browser + server) - Meant to be used with a universal framework, such as Next.js [DEMO](https://universal-language-detector.now.sh/)
